@@ -1,0 +1,1 @@
+Welcome to the VEX Robotics Competition Team 5588T development wiki! This wiki contains all the information on how to set up the development environment and all dependencies, as well as how to utilize the tools developed by Team 5588T.
